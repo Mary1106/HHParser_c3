@@ -1,0 +1,92 @@
+[
+  {
+    "vacancy_id": "123754136",
+    "vacancy_name": "Python Developer",
+    "company_id": 80,
+    "company_name": "Альфа-Банк",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/123754136"
+  },
+  {
+    "vacancy_id": "123214506",
+    "vacancy_name": "Python-разработчик /Middle+",
+    "company_id": 80,
+    "company_name": "Альфа-Банк",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/123214506"
+  },
+  {
+    "vacancy_id": "123307849",
+    "vacancy_name": "Python-разработчик",
+    "company_id": 80,
+    "company_name": "Альфа-Банк",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/123307849"
+  },
+  {
+    "vacancy_id": "123187945",
+    "vacancy_name": "Руководитель направления автоматизации процессов управления ликвидностью (Python-разработчик)",
+    "company_id": 80,
+    "company_name": "Альфа-Банк",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/123187945"
+  },
+  {
+    "vacancy_id": "123113487",
+    "vacancy_name": "Senior Python developer",
+    "company_id": 4233,
+    "company_name": "Х5 Group",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/123113487"
+  },
+  {
+    "vacancy_id": "122718741",
+    "vacancy_name": "Data-аналитик / Python ML программист",
+    "company_id": 4233,
+    "company_name": "Х5 Group",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/122718741"
+  },
+  {
+    "vacancy_id": "122632968",
+    "vacancy_name": "Младший Python-разработчик, Группа сетевой автоматизации",
+    "company_id": 2180,
+    "company_name": "Ozon",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/122632968"
+  },
+  {
+    "vacancy_id": "123152750",
+    "vacancy_name": "Стажер-инженер по тестированию (python), Рантайм поиска и индексация, Ozon Tech",
+    "company_id": 2180,
+    "company_name": "Ozon",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/123152750"
+  },
+  {
+    "vacancy_id": "123735013",
+    "vacancy_name": "Инженер по автоматизации тестирования Python, Ozon Travel",
+    "company_id": 2180,
+    "company_name": "Ozon",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/123735013"
+  },
+  {
+    "vacancy_id": "123090086",
+    "vacancy_name": "Инженер по автоматизации на Python",
+    "company_id": 2180,
+    "company_name": "Ozon",
+    "salary_from": null,
+    "salary_to": null,
+    "url": "https://hh.ru/vacancy/123090086"
+  }
+]
